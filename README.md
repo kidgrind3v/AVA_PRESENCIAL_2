@@ -241,7 +241,7 @@ flowchart TD
 | **Nome 2** | Listagem, busca por código e atualização de status |
 | **Nome 3** | Ordenação, menu principal, integração e testes gerais |
 
-> ✏️ *Troque os nomes e, se quiser, adicione links para os perfis do GitHub.*
+
 
 ---
 
