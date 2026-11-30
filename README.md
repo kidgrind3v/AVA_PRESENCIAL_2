@@ -174,7 +174,7 @@ flowchart TD
 
 ## 🧪 Casos de teste
 
-> ✏️ *Adicione prints dos testes na pasta `docs/`.*
+
 
 ### ✅ Teste 1 – Cadastro e listagem
 
