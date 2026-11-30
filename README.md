@@ -237,9 +237,9 @@ flowchart TD
 
 | Integrante | Responsabilidade |
 |---|---|
-| **Nome 1** | Cadastro, validação e controle da quantidade de OS |
-| **Nome 2** | Listagem, busca por código e atualização de status |
-| **Nome 3** | Ordenação, menu principal, integração e testes gerais |
+| **Daniel 1** | Cadastro, validação e controle da quantidade de OS |
+| **Rhauan 2** | Listagem, busca por código e atualização de status |
+| **Walacy 3** | Ordenação, menu principal, integração e testes gerais |
 
 
 
