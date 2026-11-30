@@ -250,9 +250,6 @@ flowchart TD
 ```text
 📦 AVA_PRESENCIAL_2
  ┣ 📜 sistema_os.por       # Algoritmo em Portugol
- ┣ 📁 docs
- ┃ ┣ 📄 relatorio.pdf      # Relatório curto (pseudocódigo/fluxograma + testes)
- ┃ ┗ 🖼️ prints/            # Evidências dos casos de teste
  ┗ 📄 README.md
 ```
 
